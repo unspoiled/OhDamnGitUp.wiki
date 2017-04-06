@@ -4,7 +4,12 @@ we are going to build a clock using the raspberry pi 0w, and using a web interfa
 
 we are going to build this by separating the task into key groups, the time keeping and alarm checking. web interfaces, hardware and documentation,tester?. each person will be responsible for there position and while there is no documentation or testing to do in the main system, the tester can help keep everyone on track for the goal completion time of 18th may, leaving us a week or more to cover for unexpected problems as well as test the system. the system should be made the best it can be by assigning people into the tasks available based on there skills. members of this team have varied skills from each other such as web development experience, pi hardware experience and so on. making each job have a person best suited to it, this should help us to ensure quality.
 
--what are we going to build
+- how are we going to build it?
+by having a web interface built to take alarm settings whether to remove or add alarms, and save them to a communal file in an appropriate format. the alarm system itself will use the pi's operating system to keep track of the time and check against the list of alarms, saving the information of the next alarm to variables. when the time is reached, the clock goes off, it checks and saves the next alarm and waits. The system will also be outputting the current time to screen output so that the user can constantly see the time.
+
+This this clock has the target market of students, an alarm clock goes a long way for students who spend all night "studying" and still have to wake up for those annoying 9am tutorials. having this alarm in particular be more customization than the average as well as more access able through the web interface, it may take getting use to by the user, but being able to set the alarm without having to physically go to the alarm could be very appealing.
+
+- what are we going to build
 
 - who is going to build what
 
