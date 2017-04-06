@@ -1,5 +1,9 @@
 Welcome to the OhDamnGitUp wiki!
 
+we are going to build a clock using the raspberry pi 0w, and using a web interface to set alarms and communicate with the device.
+
+we are going to build this by separating the task into key groups, the time keeping and alarm checking. web interfaces, hardware and documentation,tester?. each person will be responsible for there position and while there is no documentation or testing to do in the main system, the tester can help keep everyone on track for the goal completion time of 18th may, leaving us a week or more to cover for unexpected problems as well as test the system. the system should be made the best it can be by assigning people into the tasks available based on there skills. members of this team have varied skills from each other such as web development experience, pi hardware experience and so on. making each job have a person best suited to it, this should help us to ensure quality.
+
 -what are we going to build
 
 - who is going to build what
