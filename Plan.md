@@ -21,7 +21,7 @@ We will be ensuring build quality by maintaining one position on the team to be 
 
 
 
-This this clock has the target market of students, an alarm clock goes a long way for students who spend all night "studying" and still have to wake up for those annoying 9am tutorials. Having this alarm in particular be more customization than the average as well as more accessible through the web interface, it may take getting use to by the user, but being able to set the alarm without having to physically go to the alarm could be very appealing.
+This clock has the target market of students, an alarm clock goes a long way for students who spend all night "studying" and still have to wake up for those annoying 9am tutorials. Having this alarm in particular be more customization than the average as well as more accessible through the web interface, it may take getting use to by the user, but being able to set the alarm without having to physically go to the alarm could be very appealing.
 
 
 
