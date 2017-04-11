@@ -3,10 +3,15 @@ Welcome to the OhDamnGitUp wiki!
 We are going to build a clock using the raspberry pi 0w, and using a web interface to set alarms and communicate with the device.
 
 We are going to build this by separating the task into key groups,
+
 -the time keeping and alarm checking
+
 -web interfaces
+
 -hardware
+
 -documentation, testing and general do it all man
+
 Each person will be responsible for their position and while there is no documentation or testing to do in the main system(hah), the tester can help keep everyone on track for the goal completion time of 18th may, leaving us a week or more to cover for unexpected problems as well as test the system more. The system should be made the best it can be by assigning people into the tasks available based on there skills. Members of this team have varied skills from each other such as web development experience, pi hardware experience and so on. Making each job have a person best suited to it, this should help us to ensure quality.
 As far as implimentation goes we will have a web interface built to take alarm settings whether to remove or add alarms, and save them to a communal file in an appropriate format. The alarm system itself will use the pi's operating system to keep track of the time and check against the list of alarms. The alarm section of the clock will operate by doing a somewhat recursive check-then-wait loop. It will start by reading the alarms into memory then checking the time of each one vs the current time, if it is within a period after the current time it will call the alarm checker again with a half sized period until it is under a minute then call said alarm after a short wait. The system will also be outputting the current time to screen output so that the user can constantly see the time. This system will mainly written in c++.
 
